@@ -27,4 +27,7 @@
     <!-- Dolby -->
     <project name="Badmaneers/hardware_dolby" path="hardware/dolby" remote="github" revision="16.0" />
 
+    <!-- Dolby -->
+    <project name="Badmaneers/packages_apps_OplusCamera" path="packages/apps/OplusCamera" remote="github" revision="main" />
+
 </manifest>
